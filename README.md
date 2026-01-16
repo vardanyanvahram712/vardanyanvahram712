@@ -29,23 +29,27 @@
 
 
 ### ⚙️ &nbsp;GitHub Analytics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vardanyanvahram712&show_icons=true&theme=transparent&hide_border=true)
+<!-- GitHub Stats -->
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vardanyanvahram712&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vardanyanvahram712&layout=compact&theme=transparent&hide_border=true)
+<!-- Top Languages -->
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vardanyanvahram712&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vardanyanvahram712&theme=transparent&hide_border=true)
+<!-- GitHub Streak -->
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=vardanyanvahram712&theme=tokyonight&hide_border=true)
 
-![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vardanyanvahram712&theme=transparent)
+<!-- Profile Summary -->
+![Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vardanyanvahram712&theme=tokyonight)
 
-![Repo Stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vardanyanvahram712&theme=transparent)
+<!-- Repo Stats -->
+![Repo Stats](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vardanyanvahram712&theme=tokyonight)
 
 
 ## 🗂️ Highlight Projects
 
 
 ### 👨🏻‍💻 &nbsp;Contact
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue&link=https://www.linkedin.com/in/vvahram/)](https://www.linkedin.com/in/vvahram/) 
+[![Linkedin](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue&link=https://www.linkedin.com/in/vvahram/)](https://www.linkedin.com/in/vvahram/) 
 [![Gmail Badge](https://img.shields.io/badge/Gmail-red?style=flat-square&logo=Gmail&logoColor=white&link=mailto:vardanyanvahram712@gmail.com)](mailto:vardanyanvahram712@gmail.com)
 [![Instagram Badge](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white&link=https://instagram.com/vahram_vardanian)](https://instagram.com/vahram_vardanian)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vardanyanvahram712)
 [![Phone](https://img.shields.io/badge/Phone-%2B37498588515-0A0A0A?style=for-the-badge&logo=google-voice&logoColor=white)](tel:+37498588515)
